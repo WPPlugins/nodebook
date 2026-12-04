@@ -1,0 +1,329 @@
+Nodebook changelog: earlier versions
+
+= 1.34.0 =
+* New: "Likely to buy" (0–99) for every lead, with the reasons in words. Node learns from your own customers what buyers did before they bought (where they came from, how often they came back, which pages they read, whether they asked or left a phone number) and how warm someone is right now. No AI and no account: plain statistics, on your site. Until you have about ten customers it starts from how small businesses usually sell. Sort Contacts by it; Today puts the most likely buyers first.
+* New: best time to reach someone, from when they are usually on your site, on the contact, on Today and in the phone app.
+* New: due to reorder. Customers who buy at a steady rhythm and are past their usual moment get their own list on Today and a nudge from Node.
+= 1.33.0 =
+* New: the phone app catches up. Write and send emails from the phone (with your reply templates), ask for a review by email or WhatsApp, see "For you" (mentions and next steps from teammates) on Today, add a next step (and who it is for) when you log a call or note, and type @ to mention a teammate.
+* Better: the phone app has the same look as Nodebook on the computer: coloured avatars, action tiles, grouped lists, a blurred tab bar and a coloured timeline.
+= 1.32.1 =
+* Better: Journeys lists line up. Every card has fixed columns with labels on top, so numbers, "hot" and "converted" sit under each other and the bars are the same width. Product details (like the price) moved under the name instead of cutting it off.
+* Fix: the company page's account activity spread each line across the full width on wide screens. Each event now reads as one line, with the time on the right.
+* Better: automations, emails your site sends and review requests have their own icons on the timeline.
+* Better: the Integrations page no longer asks your email tool for its lists every time it opens.
+= 1.32.0 =
+* New: Automations (Settings → Automations). Ready-made recipes, one switch each, that put next steps on Today and send the few emails you always mean to send: get back to every new lead, nudge deals that went quiet, try again after a lost deal, stay in touch with customers, thank customers when a deal is won, and welcome new subscribers. Days and wording can be changed; everything they do shows on the timeline, and nothing runs twice.
+* New: review requests. Add your Google (or Tripadvisor, Trustpilot) review link and Nodebook plans "Ask for a review" a few days after a win or an order. One tap sends the message by email or WhatsApp; the step is ticked off and nobody is asked twice within half a year.
+* New: dates that matter. Birthdays and any other yearly date field on contacts become a next step on the day, or a few days before.
+* New: newsletter-type emails carry a one-click unsubscribe link (and List-Unsubscribe header).
+* New: email tool sync (Integrations → Email tools). Connect MailPoet, Mailchimp or Brevo: subscribers go to your list, unsubscribes, bounces and spam complaints are unsubscribed there, and unsubscribes in the tool come back to Nodebook. Existing subscribers are sent in the background with one button.
+* New: emails your site sends to a contact (WooCommerce order emails, booking confirmations, password resets) show on their timeline with the plugin that sent them. Subject only; switch it off in Integrations.
+* New: @mentions. Type @ in a note to pick a teammate; they get an email and a "For you" card on Today. Giving a teammate a next step notifies them the same way.
+* Better: with "Just me" picked under Settings → Team, the team-only settings are hidden.
+* Fix: no daily digest or weekly summary emails while sample data is in.
+
+Older versions: see changelog.txt.
+
+= 1.31.0 =
+* New: email someone straight from Nodebook. The Email button on a contact (and on Today) opens a compose sheet with a suggested message and your reply templates; it goes out through your site's own mail (any SMTP plugin applies), replies land in your own inbox, and it is logged on their timeline as a follow-up. A warning shows for people who unsubscribed or bounced, and nothing is sent to anyone who marked your email as spam. Cmd/Ctrl-click still opens your mail app.
+* New: sample data. Fill Nodebook with two dozen people, companies, deals, tasks and visits for your kind of business, from Today or Tools. A strip at the top says it is sample data, no alerts are emailed, and one click removes exactly that and nothing else.
+* New: two blocks for the block editor: a Nodebook contact form (optional phone, company and message fields, and a newsletter checkbox) and a newsletter sign-up form. Both show live in the editor.
+= 1.30.0 =
+* New: CRM-only mode, for a site that exists just to run Nodebook (like crm.yourbusiness.com). Off by default; switch it on under Settings → Your business. Visitors see a clean Nodebook sign-in page and nothing else, search engines are kept out (robots.txt, no sitemaps, no indexing), WordPress's public user list and XML-RPC sign-in are switched off, and signing in opens Today. Forms, the webhook, tracking and the phone app keep working. Settings warns you if the site still has published pages.
+* New: Board and Deals can be shown as a list: the columns become grouped sections and the cards become rows, still draggable. Board stays the default; each person's choice is remembered.
+* Changed: no more duplicate settings. Form plugins, any other form, WordPress sign-ups, bookings and the inbound webhook are switched on and off in Integrations only; Settings → Capture shows what is being captured, keeps how it is captured, and links there.
+* Fixed: Node's corner button no longer shows a square shadow behind him.
+
+= 1.29.0 =
+* New: Settings → Integrations. Everything Nodebook is connected to on one screen: form plugins, booking plugins, WooCommerce, WordPress sign-ups, the inbound webhook, the phone app, AI assistants and CRMs you can move in from. Each shows what came in over the last 30 days, with a switch to turn it on or off. Fine-tuning stays in Settings.
+
+= 1.28.1 =
+* New: add someone to a list straight from their page. Tap a list to add or remove them, saved at once; type a name to make a new list and add them in one go. The Lists card now shows even before you have any lists.
+
+= Earlier versions =
+See changelog.txt in the plugin folder.
+
+= 1.28.0 =
+* New: the deal page opens with the value in large type, a track of the stages showing where the deal is, how long it has been there, and the contact, company and close date as tappable chips.
+* New: Journeys shows new contacts as a bar chart (per day, week or month), the period as a segmented control, and coloured tiles on every number.
+* New: Growth gets a score ring and a ring per area (Google, AI answers, content, sales, staying in touch, site basics), each opening its list.
+* New: Settings looks like the iPhone's Settings app: coloured icon tiles in the side list and switches on the right for every on/off option.
+
+= 1.27.0 =
+* New: a new look, inspired by iOS. Nodebook opens as an app of its own, with its own sidebar instead of the WordPress menu and toolbar (Settings → Full screen to switch back). Large titles, rounded cards, pill buttons, switches and segmented controls throughout, in the system font.
+* New: people have colour. Round avatars with initials, in a colour that stays the same for each person, on Today, the contact list, boards, rosters and companies. Pills say what they mean: orange for hot, red for owed or late, green for paid or done.
+* New: Today opens with four tiles: new contacts this week, the open pipeline, tasks due and the next gathering. Call, WhatsApp and email are round buttons on every follow-up.
+* New: the contact page leads with a big avatar and name and action tiles like the iPhone's Contacts app: call, WhatsApp, email, watch.
+* New: gatherings get a cover, a date badge, a seats ring and a paid bar, plus a card to plan the next one.
+* New: on phones, a tab bar at the bottom (Today, Contacts, Deals, Gatherings, More) and the sidebar as a sheet.
+
+= 1.26.0 =
+* Changed: a polish pass over every screen. Notices from other plugins no longer crowd Nodebook's pages. Row actions, deletes and small controls share one look, with icon buttons for delete and edit. Lists of contacts and companies scroll inside their card instead of breaking the page, with pill filters and a search box with an icon.
+* Changed: phones and small screens. The tabs scroll in one row, the header fits, nothing scrolls sideways at 390px, and touch targets are larger.
+* Changed: the contact hero shows Hot next to the name, and visited pages show time, title and path. Gatherings have a proper switch for pipeline deals. Modules offer a clear button to delete a module's data.
+* Fixed: Board, the contact status board, stays when deals are switched off. Reports no longer say "Updated 57 years ago" before their first build.
+
+= 1.25.1 =
+* Changed: a cleaner contact sidebar. Email consent shows its status next to the title and changes with three clear choices and a reason; More actions has a tidy merge box and a proper delete button. Buttons in the sidebar share one size, and Node's corner button no longer covers the last card.
+
+= 1.25.0 =
+* New: a setup that asks five quick questions, one at a time: your kind of business (Nodebook suggests one and says why), just you or a team, when shop customers become contacts, what to switch on, and how Node should talk to you. It opens once after activation and can be run again from Settings.
+* New: presets per kind of business. A boutique shop gets customers and orders without a sales pipeline; real estate, B2B and retreats get deals; retreats also get Gatherings. Everything stays changeable later, and switching something off keeps its data.
+* New: Deals can be switched off (Settings → Your business): Deals, deal cards and deal tips leave the screens, the phone app and the weekly email.
+* New: the Modules screen marks modules recommended for your kind of business.
+
+= 1.24.0 =
+* New: Gatherings, for retreats, workshops, trips and events. Plan one with dates, spots, price, deposit and when the balance is due, and keep a roster of who is interested, who has a spot, who is on the waitlist and who cancelled. Record deposits, balances and refunds per person; the roster shows who still owes. Mark who came afterwards, copy everyone's email, or download the roster as a CSV.
+* New: people arrive on the roster by themselves: a form sent from the gathering's page (interested), a WooCommerce order of its product (reserved and paid, refunds taken back), or a booking whose name matches (Amelia events, LatePoint and other booking plugins). Add-ons can use the nodebook_gathering_join action.
+* New: everyone on a roster can get a deal that follows along: a payment moves it to "Deposit paid", paying in full wins it, cancelling loses it.
+* New: Node points out balances that are due, spots that opened up for people on the waitlist, interested people who have not reserved, who to mark as came, and past guests to invite to the next one.
+* New: "Retreats & gatherings" as a kind of business, with its own wording, high-intent pages, suggested fields (retreat of interest, preferred dates, group size, room and dietary preferences) and deal stages. Choosing it switches the Gatherings module on; any other kind of business can switch it on under Modules.
+* New: a contact's page shows their gatherings and adds them to an upcoming one.
+
+= 1.23.1 =
+* Fixed: a phone connected before 1.23 (or its home-screen app) opened /node/ and got "page not found". A connected phone is now moved to the new private address and keeps working; strangers still get "page not found".
+* Fixed: page caches (LiteSpeed, Cloudflare and others) could keep an old copy of the app or its "page not found" page, so connecting seemed to fail.
+* Fixed: two requests at the same moment could each pick a different private address right after updating.
+
+= 1.23.0 =
+* New: choose when Node's morning note goes out: pick the time and the days (every day, workdays or any days you like). Settings shows when the next one is due.
+* Changed: the phone app now lives at a private, random address per site that is never linked or shown. Only the QR code (or the one-time link next to it) opens it; anyone else gets your theme's "page not found". A phone connected on 1.22 needs to be connected once more.
+* Changed: Settings puts Deal stages right after Your business; Data and privacy comes last.
+* Changed: the Fields screen shows one object at a time (Contacts, Companies, Deals) with an add bar on top, cleaner field rows with type marks and counts, built-in fields in a compact grid, and form fields to promote beside the list.
+
+= 1.22.0 =
+* New: Node on your phone. A small app at yoursite.com/node/ with Node's focus, people waiting (one-tap Call, WhatsApp, Email and Done), today's tasks (tick them off), deals to close, contact search and contact cards where you log a call, message or note. Add it to your home screen from Safari or Chrome; the last screens stay readable without a connection. Light and dark mode.
+* Connect a phone under Settings → Node: scan the QR code or type the 6-digit code. No password on the phone, works with two-factor plugins, and each phone can be disconnected. Only the person Node works for can connect a phone, and the phone only opens the app, not WordPress itself.
+* If your site already has a page at /node/, the app lives at /nodebook-app/ instead.
+* Cleaner toggles everywhere (Change, More actions, Add a task…): a soft chevron that turns when opened instead of the browser's triangle, and “Add a task” as a proper button.
+
+= 1.21.0 =
+* New: Growth (Journeys → Growth). Node checks what helps people find you and come back, for every kind of site: shops, bookings, services, rentals, B2B and blogs. Get found on Google (search engines allowed, Search Console, sitemap, search description, SEO plugin), show up in AI answers (AI crawlers allowed in robots.txt, llms.txt, structured data about your business), content (fresh articles, thin pages, featured images, alt text, weak SEO scores), selling (Google Merchant Center, Facebook and Instagram, product photos and descriptions, reviews, Google Business Profile, online booking, a working contact form), staying in touch (newsletter, share images) and site basics (https, statistics, cache, missing pages, tagline, readable addresses, privacy policy, site icon).
+* Node looks at your own pages once a day, like a visitor would, so it works with any theme and any SEO plugin. It recognises Yoast SEO, Rank Math, All in One SEO, SEOPress, The SEO Framework, Site Kit by Google, Google for WooCommerce, Facebook for WooCommerce, MailPoet and other newsletter tools, Redirection, Customer Reviews for WooCommerce and common cache plugins.
+* AI visitors: see how often ChatGPT, Claude, Perplexity, Gemini and other AI crawlers read your site, and which pages.
+* Pages people could not find: missing pages real visitors ran into (scanner noise left out).
+* Every tip says why it matters and links to the fix. Mark tips done, or “not for me” to hide them for good.
+* Node mentions the most useful growth tip on Today, after anything about people, tasks and deals. Administrators only; switch it off under Settings → Node.
+
+= 1.20.0 =
+* Click Node in the corner and he opens right where you are: what he thinks about the contact or deal on screen, today's three things with "Not now", and a way to Today. No more jumping to another screen.
+* Node on more screens: a one-line tip on every contact and deal that needs something (waiting for an answer, ordered while a deal is open, overdue task, close date passed, no next step, gone quiet), a friendly empty Contacts list and Deals board, and his face on success messages.
+* Just you, or a team? Node asks during setup. Just you hides owners, assignees and the "Mine / Everyone" switches everywhere; change it any time under Settings → Team.
+* You decide when shop customers become contacts: every buyer at checkout, only once an order is paid, only for people already in Nodebook, or never. Earlier orders of a new contact come along only if you want. Past customers come in only when you press Import past orders.
+* Existing WordPress users come in only when you ask: Import & Export → Import existing WordPress users, by role. Administrators, your team and staff roles are never added.
+* Deal stages are part of Settings now: reorder with the arrows, remove, add, and one Save settings saves everything.
+* The Nodebook menu follows the app: Today first, then Contacts, Deals, Board, Journeys, Companies, Segments, Duplicates, Import & Export, Fields, Modules, Settings. Clicking Nodebook opens Today.
+
+= 1.19.0 =
+* Meet Node: a little green blob at the top of Today who tells you the three things that deserve your attention right now, in order: someone waiting for an answer, overdue tasks, a contact who ordered while their deal is still open, buying signals, deals past their close date, good customers gone quiet, and anything on Nodebook's side that needs a look. One tap to act, "Not now" to hide a thing for three days.
+* New setup: Node walks you through getting started one step at a time instead of a checklist.
+* Node sits in the corner of every other Nodebook screen with how many things are waiting; click him to go to Today.
+* Morning note (optional, Settings → Node): Node emails the owner what to focus on at 7:30, only on days when something needs them.
+* Pick Node's personality in Settings → Node: playful (default), calm, or off for just the lists.
+* No AI, nothing leaves your site: Node reads what Nodebook already knows.
+
+= 1.18.0 =
+* New look: a white header across the top with the main parts (Today, Contacts, Deals, Board, Journeys), search and settings, and a row of tabs under it per part (All contacts, Companies, Segments, Duplicates; Open, Won, Lost; Settings, Fields, Modules, Import & Export).
+* Calmer screens: near-black for the main button on each screen, neutral greys, thin borders instead of shadows, headings in normal case, more room in tables, and one set of line icons.
+* Every screen has the same header: title (with a count where it helps) on the left, buttons on the right, a back link where you came from.
+* Settings: a menu on the left that follows where you are on the page, and Save with ⌘S or Ctrl+S.
+* Press / anywhere in Nodebook to search contacts.
+* No contacts yet? The contact list shows three ways to start: import a CSV, add one by hand, or use your forms.
+
+= 1.17.0 =
+* New: your own deal fields (Fields → Deal fields), like an event date, the number of guests or the venue: text, number, amount, date, choice, yes/no and link. They appear on the deal form; tick "On cards" to see them on the deals board. Choice and yes/no fields can filter the board and the won and lost lists. Included in the deals CSV export, the personal-data export and the AI assistants module.
+* New: pick the contact by searching while you type: name, email, phone or company, with only the contacts you may see. A new email address offers to add the contact. The duplicate field on a contact's profile ("Merge a duplicate") searches the same way.
+* New: a company on a deal, picked by search or typed; a new name adds the company. Empty takes the contact's company.
+* New: the source of a deal, filled in from where the contact first came from (for example "Google · paid" or the form they used). The Won list shows where won deals came from.
+* New: won with an order or booking. When you mark a deal as won, pick the order or booking that paid for it (WooCommerce, hotel and appointment bookings). The deal points at it, a deal without a value takes the order's amount, and the weekly summary says how much of the won value is already in your revenue.
+* New: deals whose contact ordered or booked since the deal was added are marked "Ordered" on the board and listed on Today.
+* New: export deals to CSV (Import & Export).
+
+= 1.16.0 =
+* New: choose who sees which contacts (Settings → Team): everyone sees everything (as before), each person sees their own contacts plus unassigned ones, or only their own. Administrators always see everything.
+* With "own contacts", the contact list, search, Today, the Board, Deals, companies, segments, the dashboard widget, CSV exports and the AI assistants module only show that person's contacts; opening, editing or acting on anyone else's contact is refused. Contacts they add (by hand or with a deal) are assigned to them. Their own tasks and deals stay visible to them.
+* New: choose who may export to CSV and who may delete and merge (contacts, companies, deals): everyone who uses Nodebook, or administrators only. Buttons a person may not use are hidden.
+* New capabilities for role editors: nodebook_see_all, nodebook_export and nodebook_delete give one role or person more than the setting.
+* Importing (CSV, other CRMs, past WooCommerce orders) needs someone who sees all contacts, because an import updates contacts by email address.
+
+= 1.15.0 =
+* New: deals. A deal is a possible order, booking or project: what, for whom, how much, how far along and when you expect it to close. A contact can have several. Add one from the Deals tab, a contact or a company.
+* New: the Deals board, with a column per stage and the count and value on top of each. Drag a deal to move it (or use the menu on the card). Mine/Everyone on teams. Won and Lost lists, with the reasons deals were lost.
+* New: each deal has a page with its details, notes, next steps (tasks linked to the deal), its history and Won/Lost buttons. Lost asks why; Won makes the contact a customer. Every step goes on the contact's timeline.
+* New: your own stages (Settings → Deal stages): rename, reorder, add or remove; deals in a removed stage move to the first one.
+* New: Today lists deals past or near their expected close date. Segments can select contacts with an open, won or lost deal, or a deal in a given stage. The weekly summary reports deals won, new deals and the open pipeline value.
+* Deal values keep their own currency; totals use your main currency and show other currencies separately.
+* The personal-data export includes deals; deleting or erasing a contact deletes their deals; merging moves them.
+* AI assistants module: new "List deals" ability; "Get contact" includes deals; "Weekly numbers" includes deals.
+
+= 1.14.0 =
+* New: Today, the screen to open every morning (first tab; Nodebook users land on it). In one list: inquiries waiting for an answer, tasks due today or overdue, other follow-ups (buying signals, people coming back, snoozes that ended, contacts gone quiet) and what is coming up this week. Each row shows why, the last contact moment ("Called · No answer, 3 days ago"), the next step and one-tap Call, WhatsApp and Email.
+* New: tasks. As many next steps per contact as you need ("Send the quote", "Call back Friday"), each with a due date, an assignee and, when done, an outcome. Add them on the profile, reschedule or tick them off from Today or the profile. Done tasks and their outcomes are kept on the timeline.
+* New: logging a call, WhatsApp, email or meeting asks how it went (spoke, no answer, left a message, sent a quote, not interested, said yes) and offers the next step right away ("No answer" suggests "Try again" tomorrow).
+* New: reply templates (Settings → Signals) with {first_name}, {item}, {site} and {my_name}, picked next to the WhatsApp and Email buttons.
+* Changed: "Follow up again" reminders are now tasks. Snoozes and existing reminders keep working as before.
+* AI assistants module: "Get contact" includes tasks; "Add a note" with a date plans a follow-up task.
+
+= 1.13.0 =
+* Fixed: a new inquiry (a form, the webhook, any integration) now always goes on "Follow up today" until someone answers it, also when the visitor declined analytics cookies or was never tracked. Unanswered inquiries sort first, stay up to 30 days, and show what was asked ("Waiting for an answer: Viewing request: Villa 26"). On upgrade, inquiries of the last 7 days are picked up.
+* New: choose what snoozing means (Settings → Signals): new interest brings a snoozed contact back early (as before), or they stay snoozed until the date. A new inquiry always brings them back.
+* Fixed: the personal-data export (Tools → Export Personal Data) now includes the whole timeline in pages instead of stopping at 5,000 entries, with everything stored for each entry: form messages and fields, note text, consent wording, event values. It also lists other email addresses, the pinned note and lists.
+* Fixed: amounts in different currencies are no longer added together. Totals use WooCommerce's currency (or the one you set under Settings when WooCommerce is not used); bookings and orders in other currencies are shown separately on the profile ("$200.00 + €300.00") and left out of revenue figures.
+
+= 1.12.1 =
+* New: move in from Groundhogg: contacts with their original dates, phones, company and job title, address, owner, opt-in status (confirmed, unconfirmed, weekly/monthly, unsubscribed, bounced, spam), tags as static segments, custom properties as your fields, notes and calls.
+* New: move in from Jetpack CRM: contacts with their original dates, all phone numbers, address, owner and other email addresses, customer status, companies, tags as static segments, custom fields as your fields (dates converted), notes, calls, emails and meetings. "Do not email" and blacklisted contacts come in as unsubscribed.
+* Both tested against Groundhogg 4.10 and Jetpack CRM 6.8.6; safe to run again.
+
+= 1.12.0 =
+* New: email consent per contact (not asked, subscribed, waiting for confirmation, unsubscribed, bounced, marked as spam), with proof on the timeline: when, where, and the wording the person agreed to. Shown on the profile (with a manual change that records who made it), as a list column and filter, in smart segments, CSV import and export, the personal-data export and the AI assistants module.
+* New: newsletter checkboxes are recognised in form submissions (English, Spanish, Dutch and German), including Contact Form 7 acceptance boxes with their own text. Privacy-policy boxes are not consent. A form called "Newsletter" or "Subscribe" is the opt-in itself. A later "no" unsubscribes.
+* New: rules that protect consent. Bounces and spam complaints stay until you change them; someone who unsubscribed is only subscribed again by a new opt-in of their own, never by an import, sync or webhook. When contacts are merged, a "no" wins.
+* New: [nodebook_form subscribe="checkbox"] adds a newsletter box with your wording; subscribe="yes" makes the form a signup form.
+* New: custom events with nodebook_track(), the webhook ("track") and the AI assistants module (new ability "Record an event"). On the timeline and in smart segments ("has done", "has not done", "in the last 30 days").
+* New: move in from FluentCRM (Import & Export): contacts with their original dates, companies, tags and lists as static segments, custom fields as your fields (with matching types), email consent, notes and calls, and events. Batched, safe to run again.
+* New: pin segments to the top of the contacts list (per user).
+* New: bulk "Update a field…": set, add, subtract, set only where empty, or clear one of your fields on many contacts.
+* New: "Clear all filters" on the contacts list; segment template "Email subscribers".
+* Fixed: a form or webhook key containing "email" (for example "email_consent": true or "email_verified": 1) could be taken for the email address.
+
+= 1.11.0 =
+* New: Modules (Nodebook → Modules). Optional parts you switch on only when you need them; each shows its footprint (tables, background tasks, anything on your site's pages). Off means not loaded at all. Switching off keeps the data; "Delete its data" removes it. Nothing changes for existing sites: no module is on by default.
+* New module: AI assistants. Five abilities for the WordPress Abilities API (WordPress 6.9+): search contacts, get a contact (details, journey, your fields, timeline), who to follow up with, weekly numbers, add a note (with an optional reminder). Available to the REST API and MCP clients, as the signed-in user, with the Nodebook permission.
+* Developers: a module API (`nodebook_modules` filter, `Nodebook_Module_Base`) with versioned install and upgrades, dependencies between modules, and automatic clean-up of module tables, options and scheduled tasks. New hooks: `nodebook_company_main`, `nodebook_company_sidebar`, `nodebook_journeys_sections`, `nodebook_notices`, `nodebook_weekly_data`, `nodebook_weekly_sections`, `nodebook_module_enabled`, `nodebook_module_disabled`, `nodebook_modules_loaded`.
+
+= 1.10.4 =
+Tested with real submissions and bookings in WPForms Lite 2.0, Fluent Forms 6.2, Formidable Forms 7.0, Ninja Forms 3.16, Contact Form 7, MotoPress Hotel Booking Lite 6.4, Amelia 2.4, LatePoint 5.7 and Simply Schedule Appointments 1.6.
+* Fixed: LatePoint bookings were not recorded at all (its booking objects load the customer on demand)
+* Fixed: Amelia 2.x bookings missed the service, date and price, and could pick up the staff member's email instead of the customer's
+* Fixed: paid bookings and appointments now count as orders and add to total spent (also next to WooCommerce orders); cancelled ones stop counting; pending requests stay leads until confirmed, like unpaid orders
+* Fixed: a MotoPress booking that is cancelled after it was confirmed is updated instead of staying "confirmed"
+* Improved: Fluent Forms fields are stored under their labels ("Subject", "Your Message") instead of internal names
+* Improved: on any site with WooCommerce, its own cart and checkout pages are always buying signals, whatever the business type or page language
+
+= 1.10.3 =
+* Tested with WooCommerce 11.3 on WordPress 7.1: classic and block checkout, legacy and High-Performance Order Storage, order statuses, refunds, orders entered by staff, the order screen box and "Import past orders"
+* Declares WooCommerce 11.3 compatibility (removes the "untested" notice)
+
+= 1.10.2 =
+Tested end to end on a real WordPress 6.8 site (PHP 8.3, MariaDB) with Contact Form 7, theme forms, the Nodebook form, Complianz consent and the official Plugin Check (no errors, no warnings).
+* Fixed: "translation loading was triggered too early" notice on every page with WordPress 6.7+ (filled debug logs)
+* Fixed: column toggles under Screen Options did not appear on the contacts list, so your fields could not be shown as columns
+* Fixed: new staff accounts (Nodebook user, shop manager, editor…) were captured as contacts when "New WordPress user registrations" is on
+* Fixed: utility pages (pricing, contact, about, thank-you, legal) and blog posts counted as things people are "interested in"; properties, products and service pages still do
+* Improved: one-time data repairs after an update are recorded and retried by the background repair job, so an interrupted update can never skip them
+* Improved: uninstall with "Delete all CRM data" also removes short-lived caches
+
+= 1.10.1 =
+* Fixed: order-received, view-order, thank-you and confirmation pages (and the link in a confirmation email) counted as high-intent views and sent "is looking at…" alerts. They never count now, in several languages, whatever your high-intent patterns say
+* Fixed: no alerts for 24 hours after someone orders or books
+* Changed: /booking-confirmation* removed from the vacation-rental high-intent defaults
+
+= 1.10.0 =
+* New: your own fields on contacts and companies (text, long text, number, amount, date, choice, yes/no, link), under Nodebook → Fields. Shown on the profile and in the edit form, available as list columns (Screen Options), in segments, in CSV import and export, and in personal-data exports
+* New: forms, the inbound webhook and CSV imports fill your fields by name, including other spellings and languages ("Presupuesto" → Budget); amounts like "1.250,50", "300k" and dates like "13/02/2027" are understood
+* New: "Found in your forms" lists extra fields your forms sent; turn one or more of them into a field and the existing data moves over in the background. Values that do not fit the type are left where they were
+* New: ready-made fields per business type (e.g. Check-in, Check-out, Guests and Budget for vacation rentals)
+* New: rename or hide built-in fields (email, name, phone and status are always shown)
+* New: segment conditions "is empty" / "is not empty" for numbers and amounts in your own fields
+* Fixed: switching columns off under Screen Options on the contacts list had no effect
+* Changed: "Custom fields" on a contact is now called "Other form fields"
+
+= 1.9.0 =
+* New: "Any other form" (opt-in): captures forms built into themes and page builders and hand-made HTML forms. Password, payment, file and hidden fields are never read, card-like numbers and tokens are removed, repeats are ignored and submissions are rate-limited per visitor. Add the class `nodebook-ignore` to leave a form out
+* New: "Gone quiet" follow-ups: a lead or prospect with no status change, contact or visit in 30 days; someone who came back three or more times and then stopped; a customer not back in 90 days. Each person shows up once, for a week. Can be switched off
+* New: weekly summary email (new contacts by source, form submissions, orders and revenue against last week, pipeline movement, most viewed pages), with its own day and recipients and a "Send one now" link
+* New: "Nodebook user" role that can use the CRM and nothing else in wp-admin, and lands in Nodebook after logging in
+* New: snooze a follow-up for 3 days, a week or a month
+* New: pinned facts on a contact, shown at the top of the profile and in the follow-up list; kept from both contacts when merging
+* Fixed: a field labelled "Name" with the field name "name" was not recognised as the person's name
+* Fixed: segment counts, the duplicates count, follow-up badges and report snapshots are refreshed after deleting or merging contacts
+
+= 1.8.0 =
+* New: consent works with the banner you already use: Complianz, CookieYes (and GDPR Cookie Consent), Cookiebot, Borlabs, Real Cookie Banner, GDPR Cookie Compliance (Moove) and Google Consent Mode, on top of the WP Consent API; checked in the browser and on the server
+* New: `window.nodebookConsent(true)` for any other consent banner
+* New: Status shows which consent tool was detected, and suggests requiring consent when a banner is present but Nodebook is not waiting for it
+
+= 1.7.3 =
+* Security: only staff roles (that can edit content or manage the shop) can be given access to Nodebook; customer and subscriber roles are no longer offered or accepted
+* New: "Online shop" business type, detected automatically on WooCommerce sites, with shop wording, checkout pages as high-intent defaults and "Repeat customers" / "Went to checkout, no order" segment templates
+* Fixed: sites set up before 1.3 kept the old generic high-intent list as a saved value, which hid the defaults for their business type; it is cleared on update (custom lists are kept)
+* Improved: Settings show only detected form and booking plugins (the rest on one line, still switched on for when they are installed), section links at the top, a Save bar that stays in view, a Copy button for the webhook URL
+
+= 1.7.2 =
+* Fixed: Board "Mine" now includes unassigned contacts (as Follow up today does), so the Board is no longer empty when nobody is assigned yet
+* Fixed: WooCommerce orders entered by staff (admin or point of sale) no longer link the staff account to the buyer; existing wrong links are removed automatically, which also clears false "same WordPress user" duplicates
+* Fixed: earlier WooCommerce orders missing from timelines are now imported for all contacts in the background after updating, so company and contact totals match their timelines
+* Improved: contact list layout (wider names, no wrapped emails; Created and Visits columns hidden by default under Screen Options)
+* Improved: addresses no longer repeat parts that are already contained in another part (e.g. city inside the province name)
+* Improved: empty Board columns show a drop zone
+
+= 1.7.1 =
+* Improved: softer, rounder look throughout (cards, buttons, fields, tables, pills), only on Nodebook screens
+
+= 1.7.0 =
+* New: Nodebook app header on every screen: tabs, follow-up count, search, quick links to Duplicates, Import & Export and Settings
+* New: Board: contacts in columns by status; drag and drop or use the card's menu; undo; Mine / Everyone and segment filters
+* New: status picker on the profile; status changes are logged on the timeline
+* Improved: contact rows show job title and reminder date, with Call / WhatsApp / Email in the row actions
+
+= 1.6.0 =
+* New: lead owners: assign one by one, in bulk or automatically; owner column and filter; "owner is me" segment rule
+* New: alerts about an owned contact go to its owner
+* New: Follow up today shows Mine / Everyone; unassigned contacts appear for everyone
+* New: reminders (tomorrow, 3 days, next week, 2 weeks, a month or a date), in Follow up today and the daily digest
+* New: log a call, WhatsApp, email or meeting in one click; the Call/WhatsApp/Email buttons pre-select it
+* New: choose which roles can use Nodebook
+* Faster: Journeys report served from cache and rebuilt in the background; 15,000+ queries reduced to 14 on large sites
+* Faster: follow-up badge, getting-started checks, "viewed item" segments and segment counts on large sites
+* Fixed: duplicate detection now covers every contact (it stopped at 50,000) and uses far less memory
+* New database indexes for activity lookups (added automatically on update)
+
+= 1.5.0 =
+* New: profile header with status, key numbers and Call / WhatsApp / Email / Watch in one place
+* New: timeline grouped by day, with icons
+* New: company overview: people, customers, orders, revenue and intent at a glance; details form tucked away
+* Fixed: a new WooCommerce contact who ordered before now gets their earlier orders on the timeline (existing profiles fix themselves when opened)
+* Fixed: phone numbers without a country code get one from the contact's country or your store's, so Call and WhatsApp reach the right person; no WhatsApp button when the country is unknown
+* Improved: names and cities typed in capitals are shown normally ("LIA GASCON" → "Lia Gascon")
+* Improved: addresses shown as one line with country and province names, without repeats
+* Improved: the journey only shows steps that happened, and says so when the first source is unknown
+* Improved: password managers no longer offer to fill Nodebook's forms
+
+= 1.4.0 =
+* New: Follow up today: contacts showing buying intent, with the reason and one-tap Call, WhatsApp and Email with a prefilled message in your business's wording
+* New: follow-up count on the Nodebook menu; "Done" logs the follow-up on the timeline
+* New: Call/WhatsApp/Email buttons on every profile and in alert emails
+* New: getting-started checklist with automatic detection
+* New: Status panel: tracking endpoint test, tracking, scheduled tasks, consent and a test alert email
+* New: segment templates per business type
+
+= 1.3.0 =
+* New: business types (vacation rentals, real estate, services and clinics, B2B and industrial), detected automatically or chosen under Settings
+* New: interests on every profile: properties, listings, treatments or products viewed, with key facts and searched dates
+* New: "in demand" report and, for B2B, "Companies on your site" with people and hot contacts per company
+* New: company profiles show everyone's interests and activity as one account
+* New: bookings and appointments from MotoPress Hotel Booking, Amelia, LatePoint and Simply Schedule Appointments
+* New: inbound webhook for leads and bookings from any system
+* New: click tracking for phone, WhatsApp, email, booking-engine, directions and download links
+* New: inquiries sent from a property, listing, service or product page are linked to it and named after it
+* New segment rules: viewed item by title, clicked
+* Improved: WooCommerce's own order attribution fills in the first touch when Nodebook has none
+* Improved: reports count bookings and appointments as conversions
+
+= 1.2.0 =
+* New: duplicate detection and merging (Duplicates screen, profile merge, bulk merge)
+* New: former email addresses of merged contacts keep matching future forms, orders, imports and privacy requests
+* New: a phone-only contact is linked to their email when they later submit one
+* Improved: WooCommerce totals include orders placed with any of a contact's addresses
+
+= 1.1.0 =
+* New: first-touch attribution per contact (UTM, ad click IDs, search, social, AI assistants, email, referral)
+* New: high-intent pages, "hot" contacts, watch list, instant email alerts and daily digest
+* New: Journeys report and journey card on every profile
+* New: dashboard widget "who's on your site"
+* New segment rules: first-touch source/medium/campaign/landing page, viewed page, high-intent, watched
+
+= 1.0.0 =
+* First release.
